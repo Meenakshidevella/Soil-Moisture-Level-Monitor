@@ -23,16 +23,7 @@ This project presents a **real-time soil moisture monitoring system** designed t
 - **Water Savings**: Up to 25% reduction in irrigation usage.
 - **System Reliability**: 95% uptime during field trials.
 
-## 🔄 Flowchart
-```mermaid
-flowchart TD
-    A[Soil Moisture Sensor] --> B[Microcontroller (Arduino/ESP32)]
-    B --> C[Data Processing & Threshold Check]
-    C -->|Moisture < Threshold| D[Activate Water Pump]
-    C -->|Moisture ≥ Threshold| E[Keep Pump Off]
-    B --> F[Send Data to IoT Cloud]
-    F --> G[Dashboard / Mobile App]
-📖 Related Work
+## Related Work
 This project builds upon:
 
 IoT-based Smart Farming Solutions
